@@ -1,0 +1,28 @@
+{
+  "name": "line-couple-bot",
+  "version": "1.0.0",
+  "description": "LINE 情侶紀念日 / 群組相簿 / 景點打卡 Bot",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "line-bot",
+    "node",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@line/bot-sdk": "^9.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "fs-extra": "^11.0.0",
+    "lunar-calendar-zh": "^0.1.4",
+    "node-cron": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

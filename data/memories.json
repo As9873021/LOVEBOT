@@ -1,0 +1,54 @@
+{
+  "users": {
+    "U9616e475d6ff2202baa9ca02611081db": {
+      "countdowns": [
+        {
+          "id": "cd-1765339640169",
+          "title": "未命名紀念日",
+          "date": "2023-11-6"
+        }
+      ],
+      "holidays": [
+        {
+          "id": "val-214",
+          "title": "2/14 情人節",
+          "month": 2,
+          "day": 14
+        },
+        {
+          "id": "white-314",
+          "title": "3/14 白色情人節",
+          "month": 3,
+          "day": 14
+        },
+        {
+          "id": "xmas-1225",
+          "title": "12/25 聖誕節",
+          "month": 12,
+          "day": 25
+        }
+      ]
+    }
+  },
+  "groups": {
+    "C59a2652a7c80ada373d33d2acdff066a": {
+      "albums": {
+        "2025": [
+          {
+            "url": "https://example.com/images/591425330690916866.jpg",
+            "at": "2025-12-10T06:31:53.166Z"
+          }
+        ]
+      },
+      "attractions": [],
+      "stats": {
+        "photos": 1,
+        "checkins": 0,
+        "tarot": 0
+      },
+      "countdowns": [],
+      "holidays": [],
+      "pendingFlow": null
+    }
+  }
+}
